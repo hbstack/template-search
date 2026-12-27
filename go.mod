@@ -1,6 +1,6 @@
 module github.com/hbstack/template-search
 
-go 1.22
+go 1.23.4
 
 require (
 	github.com/hbstack/back-to-top v0.2.0 // indirect
@@ -10,5 +10,5 @@ require (
 	github.com/hbstack/header/modules/theme-toggle v0.5.2 // indirect
 	github.com/hbstack/theme-search v0.1.2 // indirect
 	github.com/hugomods/seo/modules/favicons v0.2.2 // indirect
-	github.com/hugomods/simple-icons v13.14.1+incompatible // indirect
+	github.com/hugomods/simple-icons/v14 v14.0.1 // indirect
 )
